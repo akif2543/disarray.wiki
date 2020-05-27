@@ -40,7 +40,7 @@
        20: {
          id: 20,
          name: "The Lair",
-         image: "",
+         image: "url",
          channelIds: [123, 546, 9835],
          memberIds: [2, 3, 56, 757, 90],
          ownerId: 1,
@@ -48,7 +48,7 @@
        25: {
          id: 25,
          name: "Aviato",
-         image: "",
+         image: "url",
          channelIds: [12, 65, 09, 86, 45],
          memberIds: [10, 1, 23, 4, 3],
          ownerId: 2,
@@ -56,7 +56,7 @@
        30: {
          id: 30,
          name: "App Academy TAs",
-         image: "",
+         image: "url",
          channelIds: [128, 2374, 73432, 81231],
          memberIds: [1, 2, 3, 4, 5, 6, 7, 8,],
          ownerId: 3,
@@ -110,15 +110,15 @@
          id: 808,
          body: "ok squad, cometh the hour",
          authorId: 1,
-         mentionIds: [1321,1 231, 5656, 5786],
-         conversation: true/false,
-         channelId: 786,
+         mentionedIds: [2, 3, 5, 6],
+         channel: true/false,
+         channelId: 786
        },
        898: {
          id: 898,
          body: "anyone have a sec to help debug?",
          authorId: 3,
-         mentionIds: [],
+         mentionedIds: [1, 3],
          conversation: true/false,
          channelId: 262,
        },
@@ -126,21 +126,9 @@
          id: 900,
          body: "I too know things",
          authorId: 2,
-         mentionIds: [],
+         mentionedIds: [],
          conversation: true/false,
          channelId: 498,
-       },
-     },
-     mentions: {
-       972: {
-         id: 972,
-         messageId: 234,
-         mentioneeId: 1,
-       },
-       7456: {
-         id: 7456,
-         messageId: 456,
-         mentioneeId: 3
        },
      },
   },
