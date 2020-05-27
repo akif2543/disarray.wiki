@@ -39,6 +39,7 @@
 |:---	        | :---:	|:---	|
 |   `server`	|   belongs_to	|   not null, indexed, foreign key	|
 |   `user`	|   belongs_to	|   not null, indexed, foreign key	|
+|   `user_alias`	|   string	|   not null	|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -107,3 +108,18 @@
 * `user_id` references `users`
 * index on `message_id`
 * index on `user_id`
+
+### **`pins`**
+
+|  column name	|   data type	|  details	| 
+|:---	        | :---:	|:---	|
+|`id`	        |   integer	|   not null, primary key	|
+|   `message_id`	|   integer	|   not null, indexed, foreign key	|
+|   `channel_id`	|   integer	|   not null, indexed, foreign key	|
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `message_id` references `messages`
+* `channel_id` references `channels`
+* index on `message_id`
+* index on `channel_id`
