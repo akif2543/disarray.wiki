@@ -11,6 +11,8 @@
           25: "lemonWedge",
           30: "Alex Lee",
         },
+        conversationIds: [345, 973],
+        mutualFriendIds: [2],
         mentionIds: [97842, 1349, 3454],
       },
        2: {
@@ -22,6 +24,8 @@
           25: "kimkona",
           30: "json kim",
         },
+        conversationIds: [456, 796],
+        mutualFriendIds: [1],
         mentionIds: [97142, 245],
       },
        3: {
@@ -33,6 +37,8 @@
           25: "mularky",
           30: "lalo",
         },
+        conversationIds: [234, 976],
+        mutualFriendIds: [1, 2],
         mentionIds: [1236, 9283],
       },
      },
@@ -88,20 +94,17 @@
      conversations: {
        604: {
          id: 604,
-         firstUserId: 1,
-         secondUserid: 2,
+         memberIds: [1, 2, 3],
          messageIds: [123, 345, 657],
        },
        616: {
          id: 616,
-         firstUserId: 2,
-         secondUserid: 3,
+         memberIds: [1, 2, 3],
          messageIds: [987, 65, 423],
        },
        786: {
          id: 786,
-         firstUserId: 1,
-         secondUserid: 3,
+         memberIds: [1, 2, 3],
          messageIds: [1231, 987, 86, 897, 8698],
        },
      },
@@ -119,7 +122,7 @@
          body: "anyone have a sec to help debug?",
          authorId: 3,
          mentionedIds: [1, 3],
-         conversation: true/false,
+         channel: true/false,
          channelId: 262,
        },
        900: {
@@ -127,7 +130,7 @@
          body: "I too know things",
          authorId: 2,
          mentionedIds: [],
-         conversation: true/false,
+         channel: true/false,
          channelId: 498,
        },
      },
