@@ -27,24 +27,36 @@ The following routes, defined in `App` will render the main components:
 - `/@me`
   - `FriendsContainer`
     - `Friend`
-  - `ActivityBar`
-    - `ActivityItem`
+    - `ActivityBar`
+      - `ActivityItem`
+- `/@me/settings`
+  - `SettingsContainer`
+    - `SettingsBar`
+    - `Settings`
 - `/@me/:conversation_id/`
   - `ConversationContainer`
-    - `Message`
-  - `MemberBar`
-    - `Member`
-  - `MessageForm`
-- `channels/:channel_id`
+    - `MessageList`
+      - `Message`
+    - `MemberBar`
+      - `Member`
+        - `MemberPopout`
+          - `UserProfile`
+    - `MessageForm`
+- `/channels/:channel_id`
   - `ChannelContainer`
-    - `Message`
-  - `MemberBar`
-    - `Member`
-      - `MemberPopout`
-        - `UserProfile`
+    - `MessageList`
+      - `Message`
+    - `MemberBar`
+      - `Member`
+        - `MemberPopout`
+          - `UserProfile`
   - `MessageForm`
-- `servers/discover`
+- `/servers/discover`
   - `DiscoverJumbotron`
     - `SearchBar`
   - `ServerIndex`
     - `ServerIndexItem`
+- `/:server_id/settings`
+  - `SettingsContainer`
+    - `SettingsBar`
+    - `Settings`
