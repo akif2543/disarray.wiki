@@ -5,7 +5,8 @@
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
-| `username`        |  string   | not null, indexed, unique |
+| `username`        |  string   | not null                  |
+| `discriminator`   |  integer  | not null, indexed, unique |
 | `email`           |  string   | not null, indexed, unique |
 | `avatar`          |  string   | not null, default         |
 | `password_digest` |  string   | not null                  |
@@ -13,7 +14,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- index on `username, unique: true`
+- index on `discriminator, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
@@ -124,15 +125,15 @@
 
 ### **`pins`**
 
-| column name  | data type | details                        |
-| :----------- | :-------: | :----------------------------- |
-| `id`         |  integer  | not null, primary key          |
-| `message_id` |  integer  | not null, indexed, foreign key |
-| `channel_id` |  integer  | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name  | data type  | details                        |
+| :----------- | :--------: | :----------------------------- |
+| `id`         |  integer   | not null, primary key          |
+| `message_id` |  integer   | not null, indexed, foreign key |
+| `pinnable`   | references | polymorphic                    |
+| `created_at` |  datetime  | not null                       |
+| `updated_at` |  datetime  | not null                       |
 
 - `message_id` references `messages`
-- `channel_id` references `channels`
+- `pinnable_id` can reference `channels` or `conversations`
 - index on `message_id`
-- index on `channel_id`
+- index on [`pinnable_type`, `pinnable_id`], unique: true
