@@ -96,16 +96,19 @@
          id: 604,
          memberIds: [1, 2, 3],
          messageIds: [123, 345, 657],
+         pinIds: [],
        },
        616: {
          id: 616,
          memberIds: [1, 2, 3],
          messageIds: [987, 65, 423],
+         pinIds: [234, 897, 2375],
        },
        786: {
          id: 786,
          memberIds: [1, 2, 3],
          messageIds: [1231, 987, 86, 897, 8698],
+         pinIds: [234, 776],
        },
      },
      messages: {
@@ -137,6 +140,7 @@
   },
   ui: {
     loading: true/false,
+    modalOpen: true/false,
   },
   errors: {
     login: ["Incorrect username/password combination"],
