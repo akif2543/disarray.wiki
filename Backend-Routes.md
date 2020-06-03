@@ -29,14 +29,14 @@
 ### `servers`
 
 - `GET /api/servers` - returns server info for explore/search
-- `POST /api/servers` - create a new server
+- `POST /api/servers` - create a new server. Also automatically makes the creator a member of that server.
 - `PATCH /api/servers/:id` - edit server info
 
 ### `channels`
 
 - `GET /api/servers/:server_id/channels` - get all channels for a specific server
 - `POST /api/channels` - create a new channel
-- `PATCH /api/channels/:id` - edit channel name
+- `PATCH /api/channels/:id` - create a new channel
 - `DELETE /api/channels/:id` - delete a channel
 
 ### `conversations`
