@@ -4,18 +4,6 @@ The components are organized as such:
 
 - `Root`
   - `App`
-    - `Navbar`
-      - `PinsDropdown`
-      - `SearchBar`
-      - `MentionsDropdown`
-    - `ServerBar`
-      - `HomeButton`
-      - `ServerIcon`
-    - `LeftSidebar`
-      - `ChannelListItem`
-      - `ConversationListItem`
-      - `DiscoverCategory`
-      - `UserSettingsBar`
     - (main component goes here)
 
 The following routes, defined in `App` will render the main components:
@@ -25,6 +13,18 @@ The following routes, defined in `App` will render the main components:
 - `/login`
   - `SessionForm`
 - `/@me`
+  - `Navbar`
+    - `PinsDropdown`
+    - `SearchBar`
+    - `MentionsDropdown`
+    - `ServerBar`
+      - `HomeButton`
+      - `ServerIcon`
+    - `LeftSidebar`
+      - `ChannelListItem`
+      - `ConversationListItem`
+      - `DiscoverCategory`
+      - `UserSettingsBar`
   - `FriendsContainer`
     - `Friend`
     - `ActivityBar`
